@@ -20,7 +20,8 @@ sea-schema = { path = "../../../", default-features = false, features = [
 serde_json = { version = "1" }
 sqlx = { version = "0.8", features = [
     "sqlite",
-    "runtime-async-std-native-tls",
+    "runtime-async-std",
+    "tls-native-tls",
 ] }
 pretty_assertions = { version = "0.7" }
 env_logger = { version = "0" }
